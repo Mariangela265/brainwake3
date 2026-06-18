@@ -1,0 +1,342 @@
+:root {
+    --colore-verde-salvia: #4A5D4E;
+    --colore-testo-chiaro: #ffffff;
+    --colore-testo-scuro: #686668;
+    --font-titoli: 'Alexandria', sans-serif;
+    --font-testo: 'Inter', sans-serif;
+}
+
+.sezione-verde-intro {
+    background-color: var(--colore-forme) !important;
+    color: var(--colore-testo-scuro) !important;
+    padding: 64px;
+    display: grid;
+    grid-template-columns: 1fr 2fr; 
+    gap: 64px;
+    align-items: start;
+}
+
+.sezione-verde-intro h2 {
+    font-family: var(--font-titoli);
+    color: var(--colore-testo-scuro) !important;
+    font-size: 2rem;
+    
+    margin: 0;
+}
+
+.sezione-verde-intro p {
+    font-family: var(--font-testo);
+    color: var(--colore-testo) !important;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+
+.forme-intro-destra p {
+    font-size: 1.08rem;
+}
+
+
+.disturbo-causa-icona img,
+.disturbo-rimedio-icona img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    display: block;
+}
+
+
+.disturbo-punto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-top: 1px solid rgba(26, 26, 26, 0.15);
+    font-family: 'Inter', sans-serif;
+    font-size: 2.652rem;
+    color: #1a1a1a;
+}
+
+.punto-voce {
+    opacity: 0.6;
+}
+
+.punto-valore {
+    font-weight: 600;
+}
+
+
+.disturbo-cause-section {
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+    padding: 64px 0;
+}
+
+.disturbo-cause-contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.disturbo-cause-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    margin-bottom: 40px;
+}
+
+.disturbo-cause-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.disturbo-causa-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.disturbo-causa-icona {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.disturbo-causa-testo h4 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 1.235rem;
+    color: var(--colore-testo);
+    margin-bottom: 8px;
+}
+
+.disturbo-causa-testo ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.disturbo-causa-testo ul li {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.14rem;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.disturbo-causa-testo ul li::before {
+    content: '-';
+    position: absolute;
+    left: 0;
+}
+
+
+.disturbo-rimedi-section {
+    background-color: var(--colore-sfondo);
+    border-top: 1px solid rgba(104, 102, 104, 0.1);
+    padding: 64px 0;
+}
+
+.disturbo-rimedi-contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.disturbo-rimedi-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    margin-bottom: 40px;
+}
+
+.disturbo-rimedi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.disturbo-rimedio-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.disturbo-rimedio-card--ampio {
+    grid-column: 1 / -1;
+}
+
+.disturbo-rimedio-icona {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.disturbo-rimedio-card h4 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 1.235rem;
+    color: var(--colore-testo);
+    margin-bottom: 6px;
+}
+
+.disturbo-rimedio-card p {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.14rem;
+    color: var(--colore-testo);
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+
+.disturbo-testimonianze-section {
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+    padding: 64px 0;
+}
+
+.disturbo-testimonianze-contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.disturbo-testimonianze-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    margin-bottom: 40px;
+}
+
+.disturbo-testimonianze-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 64px;
+}
+
+.disturbo-testimonianza p {
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+    font-size: 0.995rem;
+    line-height: 1.8;
+    color: var(--colore-testo);
+    opacity: 0.75;
+    margin-bottom: 16px;
+}
+
+.disturbo-fonte {
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+    font-size: 0.878rem;
+    color: var(--colore-testo);
+    opacity: 0.5;
+}
+
+
+
+
+
+@media (max-width: 768px) {
+
+   
+    .sezione-verde-intro {
+        grid-template-columns: 1fr !important; 
+        padding: 40px 24px !important;
+        gap: 16px !important;
+    }
+    
+    .sezione-verde-intro h2 {
+        font-size: 1.6rem !important;
+    }
+    
+    .sezione-verde-intro p {
+        font-size: 1rem !important;
+    }
+
+    .disturbo-punto {
+        font-size: 1.4rem !important; 
+    }
+
+   
+    .disturbo-cause-section {
+        padding: 48px 0 !important;
+    }
+
+    .disturbo-cause-contenuto {
+        padding: 0 24px !important;
+    }
+
+    .disturbo-cause-titolo {
+        font-size: 1.6rem !important;
+        margin-bottom: 24px !important;
+    }
+
+    .disturbo-cause-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 24px !important;
+    }
+
+    
+    .disturbo-rimedi-section {
+        padding: 48px 0 !important;
+    }
+
+    .disturbo-rimedi-contenuto {
+        padding: 0 24px !important;
+    }
+
+    .disturbo-rimedi-titolo {
+        font-size: 1.6rem !important;
+        margin-bottom: 24px !important;
+    }
+
+    .disturbo-rimedi-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 24px !important;
+    }
+
+    .disturbo-rimedio-card h4 {
+        font-size: 1.15rem !important;
+    }
+
+    .disturbo-rimedio-card p {
+        font-size: 0.95rem !important;
+    }
+
+    
+    .disturbo-testimonianze-section {
+        padding: 48px 0 !important;
+    }
+
+    .disturbo-testimonianze-contenuto {
+        padding: 0 24px !important;
+    }
+
+    .disturbo-testimonianze-titolo {
+        font-size: 1.6rem !important;
+        margin-bottom: 32px !important;
+    }
+
+    .disturbo-testimonianze-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 32px !important;
+    }
+
+    .disturbo-testimonianza p {
+        font-size: 0.95rem !important;
+    }
+}

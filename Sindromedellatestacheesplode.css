@@ -1,0 +1,301 @@
+.soglie-intro-destra p {
+    font-size: 1.08rem;
+}
+
+
+.paralisi-causa-icona img,
+.paralisi-rimedio-icona img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    display: block;
+}
+
+
+
+.paralisi-cause-section {
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+    padding: 64px 0;
+}
+
+.paralisi-cause-contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.paralisi-cause-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    margin-bottom: 40px;
+}
+
+.paralisi-cause-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.paralisi-causa-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.paralisi-causa-icona {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.paralisi-causa-testo h4 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 1.235rem;
+    color: var(--colore-testo);
+    margin-bottom: 8px;
+}
+
+.paralisi-causa-testo ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.paralisi-causa-testo ul li {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.14rem;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.paralisi-causa-testo ul li::before {
+    position: absolute;
+    left: 0;
+}
+
+
+.paralisi-rimedi-section {
+    background-color: var(--colore-sfondo);
+    border-top: 1px solid rgba(104, 102, 104, 0.1);
+    padding: 64px 0;
+}
+
+.paralisi-rimedi-contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.paralisi-rimedi-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    margin-bottom: 40px;
+}
+
+.paralisi-rimedi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.paralisi-rimedio-card {
+    display: flex;
+    gap: 20px;
+}
+
+.paralisi-rimedio-card--ampio {
+    grid-column: 1 / -1;
+}
+
+.paralisi-rimedio-icona {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.paralisi-rimedio-card h4 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 1.235rem;
+    color: var(--colore-testo);
+    margin-bottom: 6px;
+}
+
+.paralisi-rimedio-card p {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.14rem;
+    color: var(--colore-testo);
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+
+.paralisi-testimonianze-section {
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+    padding: 64px 0;
+}
+
+.paralisi-testimonianze-contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.paralisi-testimonianze-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    margin-bottom: 40px;
+}
+
+.paralisi-testimonianze-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 64px;
+}
+
+.paralisi-testimonianza p {
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+    font-size: 0.995rem;
+    line-height: 1.8;
+    color: var(--colore-testo);
+    opacity: 0.75;
+    margin-bottom: 16px;
+}
+
+.paralisi-fonte {
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+    font-size: 0.878rem;
+    color: var(--colore-testo);
+    opacity: 0.5;
+}
+
+
+
+@media (max-width: 768px) {
+
+   
+    .paralisi-sintomi-contenuto {
+        grid-template-columns: 1fr !important; 
+        padding: 0 24px !important;
+        gap: 32px !important;
+    }
+
+    .paralisi-sintomi-sinistra h3 {
+        font-size: 1.6rem !important; 
+        margin-bottom: 16px !important;
+    }
+
+    .paralisi-sintomi-lista li {
+        font-size: 1.1rem !important; 
+        gap: 12px !important;
+    }
+
+    
+    .paralisi-card-azzurra {
+        transform: scale(1) !important; 
+        transform-origin: center center !important;
+        aspect-ratio: auto !important; 
+        padding: 24px !important;
+    }
+
+    .paralisi-card-azzurra h4 {
+        font-size: 1.3rem !important;
+    }
+
+    .paralisi-punto {
+        font-size: 1.4rem !important; 
+    }
+
+    
+    .paralisi-cause-section {
+        padding: 48px 0 !important;
+    }
+
+    .paralisi-cause-contenuto {
+        padding: 0 24px !important;
+    }
+
+    .paralisi-cause-titolo {
+        font-size: 1.6rem !important;
+        margin-bottom: 24px !important;
+    }
+
+    .paralisi-cause-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 24px !important;
+    }
+
+    .paralisi-causa-card {
+        gap: 16px !important;
+    }
+
+    
+    .paralisi-rimedi-section {
+        padding: 48px 0 !important;
+    }
+
+    .paralisi-rimedi-contenuto {
+        padding: 0 24px !important;
+    }
+
+    .paralisi-rimedi-titolo {
+        font-size: 1.6rem !important;
+        margin-bottom: 24px !important;
+    }
+
+    .paralisi-rimedi-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 24px !important;
+    }
+
+    .paralisi-rimedio-card h4 {
+        font-size: 1.15rem !important;
+    }
+
+    .paralisi-rimedio-card p {
+        font-size: 0.95rem !important;
+    }
+
+    
+    .paralisi-testimonianze-section {
+        padding: 48px 0 !important;
+    }
+
+    .paralisi-testimonianze-contenuto {
+        padding: 0 24px !important;
+    }
+
+    .paralisi-testimonianze-titolo {
+        font-size: 1.6rem !important;
+        margin-bottom: 32px !important;
+    }
+
+    .paralisi-testimonianze-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 32px !important;
+    }
+
+    .paralisi-testimonianza p {
+        font-size: 0.95rem !important;
+        margin-bottom: 8px !important;
+    }
+}

@@ -1,0 +1,342 @@
+
+:root {
+    --colore-visioni: #6379A6 !important;
+    --colore-testo-chiaro: #ffffff !important;
+    --colore-testo-scuro: #333333 !important;
+    --font-titoli: 'Alexandria', sans-serif !important;
+    --font-testo: 'Inter', sans-serif !important;
+}
+
+.sezione-blu-intro {
+    background-color: #6379A6 !important;
+    color:#333333  !important;
+    padding: 64px;
+    display: grid;
+    grid-template-columns: 1fr 2fr; 
+    gap: 64px;
+    align-items: start;
+}
+
+.sezione-blu-intro h2 {
+    background-color: transparent !important;
+    font-family: var(--font-titoli);
+    color:#333333 !important ;
+    font-size: 2rem;
+    margin: 0;
+}
+
+.sezione-blu-intro p,
+.visioni-intro-destra p {
+    background-color: transparent !important;
+    font-family: var(--font-testo);
+    color:#333333 !important ;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.visioni-intro-destra p {
+    font-size: 1.08rem;
+    color: #000000;
+}
+
+
+.cronostasi-causa-icona img,
+.cronostasi-rimedio-icona img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    display: block;
+}
+
+
+.cronostasi-punto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-top: 1px solid rgba(26, 26, 26, 0.15);
+    font-family: 'Inter', sans-serif;
+    font-size: 2.652rem;
+    color: #1a1a1a;
+}
+
+.punto-voce {
+    opacity: 0.6;
+}
+
+.punto-valore {
+    font-weight: 600;
+}
+
+
+.cronostasi-cause-section {
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+    padding: 64px 0;
+}
+
+.cronostasi-cause-contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.cronostasi-cause-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    margin-bottom: 40px;
+}
+
+.cronostasi-cause-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.cronostasi-causa-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.cronostasi-causa-icona {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cronostasi-causa-testo h4 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 1.235rem;
+    color: var(--colore-testo);
+    margin-bottom: 8px;
+}
+
+.cronostasi-causa-testo ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cronostasi-causa-testo ul li {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.14rem;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.cronostasi-causa-testo ul li::before {
+    content: '-';
+    position: absolute;
+    left: 0;
+}
+
+
+.cronostasi-rimedi-section {
+    background-color: var(--colore-sfondo);
+    border-top: 1px solid rgba(104, 102, 104, 0.1);
+    padding: 64px 0;
+}
+
+.cronostasi-rimedi-contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.cronostasi-rimedi-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    margin-bottom: 40px;
+}
+
+.cronostasi-rimedi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.cronostasi-rimedio-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.cronostasi-rimedio-card--ampio {
+    grid-column: 1 / -1;
+}
+
+.cronostasi-rimedio-icona {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cronostasi-rimedio-card h4 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 1.235rem;
+    color: var(--colore-testo);
+    margin-bottom: 6px;
+}
+
+.cronostasi-rimedio-card p {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.14rem;
+    color: var(--colore-testo);
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+
+.cronostasi-testimonianze-section {
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+    padding: 64px 0;
+}
+
+.cronostasi-testimonianze-contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+}
+
+.cronostasi-testimonianze-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    margin-bottom: 40px;
+}
+
+.cronostasi-testimonianze-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 64px;
+}
+
+.cronostasi-testimonianza p {
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+    font-size: 0.995rem;
+    line-height: 1.8;
+    color: var(--colore-testo);
+    opacity: 0.75;
+    margin-bottom: 16px;
+}
+
+.cronostasi-fonte {
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+    font-size: 0.878rem;
+    color: var(--colore-testo);
+    opacity: 0.5;
+}
+
+
+@media (max-width: 768px) {
+
+   
+    .sezione-blu-intro {
+        grid-template-columns: 1fr !important; 
+        padding: 40px 24px !important;
+        gap: 16px !important;
+    }
+    
+    .sezione-blu-intro h2 {
+        font-size: 1.6rem !important;
+    }
+    
+    .sezione-blu-intro p,
+    .visioni-intro-destra p {
+        font-size: 1rem !important;
+    }
+
+    .cronostasi-punto {
+        font-size: 1.4rem !important; 
+    }
+
+    
+    .cronostasi-cause-section {
+        padding: 48px 0 !important;
+    }
+
+    .cronostasi-cause-contenuto {
+        padding: 0 24px !important;
+    }
+
+    .cronostasi-cause-titolo {
+        font-size: 1.6rem !important;
+        margin-bottom: 24px !important;
+    }
+
+    .cronostasi-cause-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 24px !important;
+    }
+
+    
+    .cronostasi-rimedi-section {
+        padding: 48px 0 !important;
+    }
+
+    .cronostasi-rimedi-contenuto {
+        padding: 0 24px !important;
+    }
+
+    .cronostasi-rimedi-titolo {
+        font-size: 1.6rem !important;
+        margin-bottom: 24px !important;
+    }
+
+    .cronostasi-rimedi-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 24px !important;
+    }
+
+    .cronostasi-rimedio-card h4 {
+        font-size: 1.15rem !important;
+    }
+
+    .cronostasi-rimedio-card p {
+        font-size: 0.95rem !important;
+    }
+
+    
+    .cronostasi-testimonianze-section {
+        padding: 48px 0 !important;
+    }
+
+    .cronostasi-testimonianze-contenuto {
+        padding: 0 24px !important;
+    }
+
+    .cronostasi-testimonianze-titolo {
+        font-size: 1.6rem !important;
+        margin-bottom: 32px !important;
+    }
+
+    .cronostasi-testimonianze-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 32px !important;
+    }
+
+    .cronostasi-testimonianza p {
+        font-size: 0.95rem !important;
+    }
+}

@@ -1,0 +1,632 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+    --colore-sfondo: #F0F0E8;
+    --colore-testo: #686668;
+    --colore-soglie: #B1CDF4;
+    --colore-forme: #A3B4B9;
+    --colore-visioni: #6379A6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f7f6f2;
+    color: var(--colore-testo);
+    font-family: 'Inter', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.font-alexandria {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 400;
+}
+
+.font-alexandria-bold {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 32px;
+    background-color: var(--colore-sfondo);
+}
+
+.nav-logo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+    letter-spacing: -0.05em;
+    line-height: 1;
+    color: var(--colore-testo);
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--colore-testo);
+    transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #4da9ff; 
+    opacity: 1;     
+}
+
+.hero {
+    padding-top: 80px;
+    background-color: var(--colore-sfondo);
+}
+
+.hero-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    min-height: 600px;
+}
+
+.hero-testo {
+    width: 42%;
+    padding: 64px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-testo h1 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 400;
+    font-size: 6rem;
+    line-height: 1;
+    letter-spacing: -0.05em;
+    margin-bottom: 16px;
+    color: var(--colore-testo);
+}
+
+.hero-testo p {
+    font-family: 'Alexandria', sans-serif;
+    font-size: 1.4rem;
+    color: var(--colore-testo);
+    max-width: 280px;
+}
+
+.hero-immagine {
+    width: 58%;
+    position: relative;
+    min-height: 400px;
+    overflow: hidden;
+}
+
+.hero-immagine img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right;
+}
+
+.hero-gradiente {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, var(--colore-sfondo), transparent);
+}
+
+.sezione-intro {
+    background-color: white;
+}
+
+.sezione-intro .contenuto {
+    padding: 96px 32px;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 64px;
+    
+}
+
+.linea-titolo{
+    width: 60%; 
+    height: 1px;
+    background-color: #e5e7eb; 
+    margin-top: 24px;
+}
+
+.intro-etichetta {
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    opacity: 0.5;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.intro-titolo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    max-width: 100%;
+    white-space: normal;
+}
+
+.sezione-intro .contenuto p {
+    font-size: 0.875rem;
+    line-height: 1.8;
+    color: #6b7280;
+    margin-bottom: 32px; 
+}
+
+
+.sezione-intro .contenuto p:last-child {
+    margin-bottom: 0;
+}
+
+
+.intro-testo {
+   width: 60%;                
+    display: flex;
+    flex-direction: column;
+    gap: 10px;                 
+    padding-top: 26px !important;
+    
+}
+
+.intro-testo-p {
+    font-size: 2rem;
+    line-height: 1.8;
+    color: #6b7280;
+    padding-top: 8px;
+}
+
+.griglia-navigazione {
+    padding: 50px 0;
+    background-color: var(--colore-sfondo);
+}
+
+.griglia-navigazione .contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 64px;
+    text-align: center;
+}
+
+.griglia-navigazione h3 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.2rem;
+    margin-bottom: 64px;
+    color: var(--colore-testo);
+}
+
+
+.sezione-dettaglio {
+    background-color: white;
+    overflow: hidden; 
+}
+
+
+.sezione-dettaglio .contenuto {
+    padding: 80px 80px;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+}
+
+
+.dettaglio-immagine {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.dettaglio-immagine.soglie { background-color: var(--colore-soglie); }
+.dettaglio-immagine.forme  { background-color: var(--colore-forme); }
+.dettaglio-immagine.visioni{ background-color: var(--colore-visioni); }
+
+.dettaglio-testo {
+    transition: transform 0.4s ease;
+}
+
+.sezione-dettaglio .contenuto:not(.inverti) .dettaglio-immagine {
+    transform: translateX(-15%);
+}
+.sezione-dettaglio .contenuto:not(.inverti) .dettaglio-testo {
+    transform: translateX(15%);
+}
+
+.sezione-dettaglio .contenuto.inverti .dettaglio-testo {
+    transform: translateX(-15%);
+}
+.sezione-dettaglio .contenuto.inverti .dettaglio-immagine {
+    transform: translateX(15%);
+}
+
+.dettaglio-immagine img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0.5;
+    padding: 12%; 
+}
+
+.dettaglio-testo h4 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 400;
+    font-size: 3rem;
+    margin-bottom: 24px;
+    color: var(--colore-testo);
+}
+
+.dettaglio-testo p {
+    opacity: 0.7;
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.inverti .dettaglio-immagine { order: 2; }
+.inverti .dettaglio-testo    { order: 1; }
+
+.sezione-anatomia {
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+}
+
+.sezione-anatomia .contenuto {
+    padding: 60px 32px;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+   flex-direction: column;
+}
+
+.anatomia-titolo{
+   width: 100% !important;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 3%;
+    margin-top: 3%; 
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600; 
+    font-size: 2rem;
+}
+.anatomia-testo {
+    width: 100% !important;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 8%;
+    margin-top: 0% ;
+
+}
+
+.anatomia-etichetta {
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    opacity: 0.5;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.sezione-anatomia.anatomia-testo h2 {
+    margin-bottom: 24px;
+}
+
+.anatomia-testo p {
+    font-size: 1rem;
+    opacity: 0.6;
+    line-height: 1.8;
+}
+
+.sezione-anatomia .contenuto > p,
+.sezione-anatomia .anatomia-descrizione {
+   width: 100% !important; 
+    max-width: 100% !important; 
+    font-size: 0.9rem;
+    opacity: 0.7;
+    line-height: 1.8;
+    color: #6b7280;
+    margin-top: 14px;
+}
+
+.anatomia-immagine {
+  
+    width: 100% !important; 
+    max-width: 1100px !important; 
+    margin:  0 auto !important; 
+    position: relative;
+    aspect-ratio: 16 / 9; 
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.anatomia-immagine img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.lobo-etichetta {
+    position: absolute;
+    font-size: 0.55rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-weight: 700;
+    padding-left: 8px;
+    color: var(--colore-testo);
+}
+
+.sezione-citazione {
+    padding: 160px 32px;
+    background-color: white;
+    border-top: 1px solid #e5e7eb;
+    overflow: hidden;
+}
+
+.sezione-citazione .contenuto {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.sezione-citazione h2 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 600;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    color: var(--colore-testo);
+    white-space: nowrap;
+}
+
+.sezione-citazione p {
+    font-size: 0.95rem;
+    opacity: 0.7;
+    line-height: 1.8;
+    font-style: italic;
+    border-left: none;
+    transform: translateY(48px);
+}
+
+footer {
+    padding: 80px 32px;
+    background-color: var(--colore-sfondo);
+    border-top: 1px solid #f3f4f6;
+}
+
+footer .contenuto {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+}
+
+.footer-logo {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+    letter-spacing: -0.05em;
+    margin-bottom: 16px;
+    color: var(--colore-testo);
+}
+
+.footer-sottotitolo {
+    font-size: 0.6rem;
+    opacity: 0.4;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    line-height: 1.6;
+}
+
+.footer-colonna h5 {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 400;
+    font-size: 0.75rem;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    margin-bottom: 16px;
+}
+
+.footer-colonna ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-colonna li span {
+    display: block;
+    font-size: 0.875rem;
+    opacity: 0.6;
+}
+
+.footer-colonna li a {
+    font-family: 'Alexandria', sans-serif;
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: var(--colore-testo);
+    transition: color 0.2s;
+}
+
+.footer-colonna li a:hover {
+    color: #9ca3af;
+}
+
+@media (max-width: 768px) {
+
+   
+    nav {
+        padding: 16px !important;
+        flex-direction: column !important; 
+        gap: 12px !important;
+        position: relative !important; 
+    }
+    .nav-links {
+        gap: 16px !important; 
+    }
+    .nav-links a {
+        font-size: 0.7rem !important;
+    }
+
+    
+    .hero {
+        padding-top: 24px !important;
+    }
+    .hero-inner {
+        flex-direction: column !important; 
+        min-height: auto !important;
+    }
+    .hero-testo {
+        width: 100% !important;
+        padding: 32px 24px !important;
+        text-align: center !important;
+    }
+    .hero-testo h1 {
+        font-size: 3.5rem !important; 
+    }
+    .hero-testo p {
+        max-width: 100% !important;
+        font-size: 1.1rem !important;
+    }
+    .hero-immagine {
+        width: 100% !important;
+        height: 250px !important; 
+        min-height: auto !important;
+    }
+    .hero-gradiente {
+        
+        background: linear-gradient(to bottom, var(--colore-sfondo), transparent) !important;
+    }
+
+    
+    .sezione-intro .contenuto {
+        flex-direction: column !important;
+        padding: 48px 24px !important;
+        gap: 24px !important;
+    }
+    .sezione-intro .contenuto > div:first-child,
+    .sezione-intro .contenuto .soglie-intro-sinistra,
+    .intro-testo {
+        width: 100% !important; 
+    }
+    .intro-titolo {
+        font-size: 1.6rem !important;
+    }
+    .linea-titolo {
+        width: 100% !important; 
+    }
+
+    
+    .griglia-navigazione {
+        padding: 48px 0 !important;
+    }
+    .griglia-navigazione h3 {
+        font-size: 1.6rem !important;
+        margin-bottom: 32px !important;
+    }
+    .griglia-tre {
+        grid-template-columns: 1fr !important; 
+        gap: 32px !important;
+        padding: 0 24px !important;
+    }
+    .card-box {
+        width: 60% !important; 
+    }
+
+   
+    .sezione-dettaglio .contenuto {
+        grid-template-columns: 1fr !important; 
+        padding: 48px 24px !important;
+        gap: 32px !important;
+    }
+    
+    .sezione-dettaglio .contenuto:not(.inverti) .dettaglio-immagine,
+    .sezione-dettaglio .contenuto:not(.inverti) .dettaglio-testo,
+    .sezione-dettaglio .contenuto.inverti .dettaglio-testo,
+    .sezione-dettaglio .contenuto.inverti .dettaglio-immagine {
+        transform: translateX(0) !important;
+    }
+    .inverti .dettaglio-immagine { order: 1 !important; } 
+    .inverti .dettaglio-testo    { order: 2 !important; } 
+    .dettaglio-testo h4 {
+        font-size: 2rem !important;
+    }
+
+   
+    .sezione-anatomia .contenuto {
+        padding: 48px 24px !important;
+    }
+    .anatomia-immagine {
+        aspect-ratio: 4 / 3 !important; 
+    }
+    .lobo-etichetta {
+        font-size: 0.45rem !important; 
+    }
+
+    
+    .sezione-citazione {
+        padding: 64px 24px !important;
+    }
+    .sezione-citazione .contenuto {
+        flex-direction: column !important;
+        gap: 16px !important;
+    }
+    .sezione-citazione h2 {
+        font-size: 1.5rem !important;
+        white-space: normal !important; 
+    }
+    .sezione-citazione p {
+        transform: translateY(0) !important; 
+    }
+    footer .contenuto {
+        grid-template-columns: 1fr !important; 
+        gap: 32px !important;
+        padding: 0 24px !important;
+    }
+}
